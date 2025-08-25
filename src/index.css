@@ -1,0 +1,203 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f5ff;
+}
+
+.auth-card {
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  background-color: #fff;
+}
+
+.auth-logo {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4e54c8;
+}
+
+.auth-form {
+  margin-top: 24px;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.dashboard-container {
+  padding: 24px;
+}
+
+.okr-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.okr-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.okr-progress {
+  margin-bottom: 8px;
+}
+
+.okr-status {
+  font-size: 12px;
+  color: #888;
+}
+
+.ai-assistant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.ai-assistant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ai-assistant-body {
+  padding: 16px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.ai-message {
+  margin-bottom: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #f0f5ff;
+}
+
+.user-message {
+  margin-bottom: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #e6f7ff;
+  text-align: right;
+}
+
+.task-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.task-body {
+  padding: 16px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.task-item {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.task-item-text {
+  margin-left: 8px;
+  flex: 1;
+}
+
+.task-priority-high {
+  color: #f5222d;
+  border-left: 3px solid #f5222d;
+  padding-left: 8px;
+}
+
+.task-priority-medium {
+  color: #fa8c16;
+  border-left: 3px solid #fa8c16;
+  padding-left: 8px;
+}
+
+.task-priority-low {
+  color: #52c41a;
+  border-left: 3px solid #52c41a;
+  padding-left: 8px;
+}
+
+.profile-modal {
+  width: 400px !important;
+}
+
+.profile-tabs {
+  margin-bottom: 24px;
+}
+
+.teacher-dashboard {
+  padding: 24px;
+}
+
+.student-list-card {
+  margin-top: 24px;
+}
+
+.filter-row {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card {
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.stats-number {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.stats-icon {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
